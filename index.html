@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexGen Guide | 20+ Years Market Mastery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0b0f19; color: #ffffff; font-family: 'Inter', sans-serif; }
+        .gold-text { color: #fbbf24; }
+        .hero-gradient { background: radial-gradient(circle at center, #1e293b 0%, #0b0f19 100%); }
+    </style>
+</head>
+<body>
+
+    <nav class="p-5 border-b border-gray-800 flex justify-between items-center sticky top-0 bg-[#0b0f19] z-50">
+        <div class="text-2xl font-bold tracking-tighter">NEXGEN <span class="text-blue-500">GUIDE</span></div>
+        <div class="hidden md:block text-sm font-medium text-gray-400">ESTABLISHED 2006</div>
+    </nav>
+
+    <header class="hero-gradient py-20 px-6 text-center border-b border-gray-800">
+        <div class="inline-block px-4 py-1 mb-6 border border-blue-500 rounded-full text-xs font-semibold text-blue-400">
+            20+ YEARS OF TRUSTED EXPERTISE
+        </div>
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight">Master The <span class="text-blue-500">Market</span> With Logic</h1>
+        <p class="text-gray-400 max-w-2xl mx-auto text-lg mb-10">
+            NexGen Guide aapko deta hai 20 saal ka nichod. Hum trading nahi, wealth building sikhate hain.
+        </p>
+        <a href="mailto:nexgenguideofficial@gmail.com" class="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-lg font-bold transition-all transform hover:scale-105 inline-block">
+            Start Your Journey
+        </a>
+    </header>
+
+    <section class="container mx-auto py-16 px-4">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-bold">Live Market <span class="gold-text">Insight</span></h2>
+        </div>
+        <div class="bg-gray-900 rounded-2xl overflow-hidden border border-gray-700 shadow-2xl">
+            <div id="tradingview_widget" style="height: 550px;"></div>
+            </div>
+    </section>
+
+    <section class="bg-blue-600 py-12">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div>
+                <div class="text-4xl font-bold">20+ Years</div>
+                <div class="text-blue-100 uppercase text-xs mt-2">Experience</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold">100% Data</div>
+                <div class="text-blue-100 uppercase text-xs mt-2">Driven Analysis</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold">Infinite</div>
+                <div class="text-blue-100 uppercase text-xs mt-2">Growth Mindset</div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-500 text-sm">
+        <p>© 2026 NexGen Guide. Powered by 20 Years of Market Expertise.</p>
+        <p class="mt-2">Contact: nexgenguideofficial@gmail.com</p>
+    </footer>
+
+    <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
+    <script type="text/javascript">
+    new TradingView.widget({
+      "width": "100%",
+      "height": 550,
+      "symbol": "NSE:NIFTY",
+      "interval": "D",
+      "timezone": "Asia/Kolkata",
+      "theme": "dark",
+      "style": "1",
+      "locale": "in",
+      "enable_publishing": false,
+      "allow_symbol_change": true,
+      "container_id": "tradingview_widget"
+    });
+    </script>
+</body>
+</html>
